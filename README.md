@@ -1,4 +1,4 @@
-# Pioneer 2026 — Website Skeleton
+# Pioneer 2027 — Website Skeleton
 
 A complete, placeholder-based festival website skeleton with the **Pendulum swinging 3D hero**
 (Three.js tile on a cord — exact original engine, untouched) and a warm coral / sand / deep-teal
