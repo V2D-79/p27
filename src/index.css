@@ -78,17 +78,10 @@ body {
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  /* Performance optimizations */
-  overflow-x: hidden;
-  overflow-y: scroll;
 }
 
 #root {
   min-height: 100vh;
-  /* GPU acceleration */
-  transform: translateZ(0);
-  backface-visibility: hidden;
-  perspective: 1000px;
 }
 
 a {

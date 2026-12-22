@@ -967,3 +967,25 @@
   0%, 100% { transform: translateY(0); opacity: 0.5; }
   50% { transform: translateY(-8px); opacity: 1; }
 }
+
+/* ---------- moments: scroll-thrown card deck (NoirDeck) ---------- */
+/* The deck pins itself with sticky and needs the normal (non-contained) paint. */
+.noir-section {
+  content-visibility: visible;
+  overflow: visible;
+}
+
+/* Placeholder card for a moment that has no picture yet (see src/data/moments.ts). */
+.nd-placeholder {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-content: center;
+  background: repeating-linear-gradient(-45deg, transparent 0 14px, rgba(255, 255, 255, 0.06) 14px 15px), var(--nd-edge, #2b2a28);
+  color: rgba(255, 248, 241, 0.55);
+  font-family: var(--font-head);
+  font-weight: 900;
+  font-size: clamp(48px, 9vmin, 120px);
+  letter-spacing: -0.03em;
+  user-select: none;
+}
