@@ -989,3 +989,75 @@
   letter-spacing: -0.03em;
   user-select: none;
 }
+
+/* ---------- our sponsors: card marquee (see src/lib/cardMarquee.ts) ---------- */
+.cm-section {
+  padding-block: clamp(40px, 5vw, 64px);
+  background: var(--bg-3);
+  border-block: 1px solid var(--border);
+  overflow: hidden;
+}
+.cm-stage {
+  position: relative;
+  width: 100%;
+  background: #050506;
+  overflow: hidden;
+  touch-action: pan-y;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.cm-stage.is-dragging { cursor: grabbing; }
+.cm-card {
+  position: absolute;
+  left: 0;
+  top: 0;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 22px;
+  background: var(--cm-edge, #1d1c1a);
+  transform-origin: 50% 50%;
+  will-change: transform;
+  backface-visibility: hidden;
+  box-shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.7);
+}
+.cm-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+  -webkit-user-drag: none;
+}
+.cm-placeholder {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(-45deg, transparent 0 14px, rgba(255, 255, 255, 0.05) 14px 15px), var(--cm-edge, #1d1c1a);
+}
+.cm-caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 36px 16px 14px;
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.6), transparent);
+  color: var(--paper);
+  pointer-events: none;
+}
+.cm-num {
+  font-family: var(--font-head);
+  font-weight: 900;
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  color: var(--accent-2);
+}
+.cm-title { font-size: 14px; font-weight: 700; text-align: right; }
+@media (max-width: 620px) {
+  .cm-caption { padding: 24px 8px 8px; }
+  .cm-title { display: none; }
+}
