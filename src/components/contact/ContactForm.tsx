@@ -22,6 +22,7 @@ export function ContactForm() {
   const set = (k: keyof FormState) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     setForm((f) => ({ ...f, [k]: e.target.value }));
     setErrors((er) => ({ ...er, [k]: undefined }));
+    setStatus((s) => (s === "error" ? "idle" : s));
   };
 
   const validate = (): Errors => {
@@ -53,7 +54,7 @@ export function ContactForm() {
   };
 
   return (
-    <div className="contact-form-wrap card">
+    <div id="contact-form" className="contact-form-wrap card">
       <form className="contact-form" onSubmit={onSubmit} noValidate>
         <div className={cn("ff-field", errors.name && "ff-error")}>
           <label htmlFor="cf-name">Name</label>

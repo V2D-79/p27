@@ -18,7 +18,7 @@ export function Team() {
         icon={Users}
         eyebrow="People"
         title="Our Team"
-        description="Meet the passionate individuals behind PIONEER 2027. Our dedicated team of leaders, coordinators, and volunteers work tirelessly to make this event a grand success."
+        description="Meet the passionate individuals behind Pioneer 2K27. Our dedicated team of leaders, coordinators, and volunteers work tirelessly to make this event a grand success."
       />
 
       {/* Team Pioneer Section */}
@@ -27,7 +27,7 @@ export function Team() {
           <SectionHeading
             eyebrow="Leadership"
             title="Team Pioneer"
-            description="The visionary leaders guiding PIONEER 2027 to success."
+            description="The visionary leaders guiding Pioneer 2K27 to success."
             align="center"
           />
           <motion.div 
@@ -49,7 +49,7 @@ export function Team() {
           <SectionHeading
             eyebrow="Committee"
             title="Central Core Committee"
-            description="The dedicated coordinators managing all aspects of PIONEER 2027."
+            description="The dedicated coordinators managing all aspects of Pioneer 2K27."
             align="center"
           />
 

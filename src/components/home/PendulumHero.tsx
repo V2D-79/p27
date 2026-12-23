@@ -23,16 +23,16 @@ export function PendulumHero({ className, foot, ...options }: PendulumHeroProps)
     if (!ref.current) return;
     
     // Manually set initial text and make question visible during loading period
-    const qTextEl = ref.current.querySelector('[data-q]');
-    const aTextEl = ref.current.querySelector('[data-a]');
-    const qLineEl = ref.current.querySelector('.pd-q');
-    const aLineEl = ref.current.querySelector('.pd-a');
+    const qTextEl = ref.current.querySelector<HTMLElement>('[data-q]');
+    const aTextEl = ref.current.querySelector<HTMLElement>('[data-a]');
+    const qLineEl = ref.current.querySelector<HTMLElement>('.pd-q');
+    const aLineEl = ref.current.querySelector<HTMLElement>('.pd-a');
     
     if (qTextEl && aTextEl) {
       const firstQuestion = options.questions?.[0];
       const questionText = typeof firstQuestion === "string" ? firstQuestion : firstQuestion?.text ?? "Ready to compete?";
       qTextEl.textContent = questionText;
-      aTextEl.textContent = options.answer || "Pioneer 2027.";
+      aTextEl.textContent = options.answer || "Pioneer 2K27.";
       
       // Initially show the question text fully visible
       if (qLineEl) qLineEl.style.clipPath = 'polygon(0 0, 100% 0, 100% 100%, 0 100%)';
