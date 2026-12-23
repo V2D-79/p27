@@ -13,7 +13,7 @@ export function Contact() {
         icon={MessageCircle}
         eyebrow="Get in touch"
         title="Contact"
-        description="Have questions? We'd love to hear from you. Reach out to us for any queries about PIONEER 2027."
+        description="Have questions? We'd love to hear from you. Reach out to us for any queries about Pioneer 2K27."
       />
 
       {/* Contact Form with General Info Sidebar */}
@@ -229,7 +229,7 @@ export function Contact() {
                 </h2>
                 
                 <p style={{ fontSize: "clamp(15px, 2vw, 18px)", color: "var(--muted)", lineHeight: 1.7, marginBottom: "clamp(20px, 3vw, 32px)" }}>
-                  Traveling from out of town? We've got you covered. We offer comfortable and affordable accommodation options for participants attending Pioneer 2027.
+                  Traveling from out of town? We've got you covered. We offer comfortable and affordable accommodation options for participants attending Pioneer 2K27.
                 </p>
 
                 <ul style={{ display: "flex", flexDirection: "column", gap: "12px", marginBottom: "clamp(24px, 3vw, 32px)" }}>
@@ -304,7 +304,7 @@ export function Contact() {
           <SectionHeading
             eyebrow="FAQ"
             title="Frequently Asked Questions"
-            description="Find answers to common questions about PIONEER 2027."
+            description="Find answers to common questions about Pioneer 2K27."
           />
           <FAQSection />
         </div>

@@ -119,7 +119,7 @@ export const EVENTS: EventItem[] = [
     title: "Battle Blitz",
     category: "central",
     categoryLabel: "Online Gaming Competition",
-    shortDescription: "Battle-Blitz is a national-level Free Fire online gaming competition featuring squad-based Battle Royale matches, organized under PIONEER 2027 at KITCoEK.",
+    shortDescription: "Battle-Blitz is a national-level Free Fire online gaming competition featuring squad-based Battle Royale matches, organized under Pioneer 2K27 at KITCoEK.",
     description: [
       "Battle-Blitz is a national-level Free Fire online gaming competition featuring squad-based Battle Royale matches. The event includes an online qualifying round followed by an offline LAN finale, offering prizes up to ₹20,000 and participation certificates for all players.",
       "There will be two rounds: Qualifying round (Online mode) on 1st March 2027. As per rules of qualification, qualified teams are shortlisted for finale. Final round will be offline mode at KITCoEK on 7th March 2027.",

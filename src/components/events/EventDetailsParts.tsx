@@ -117,7 +117,7 @@ export function CoordinatorsSection({ event }: { event: EventItem }) {
       <div className="detail-coord-grid">
         {event.coordinators.map((c, i) => (
           <div key={i} className="detail-coord">
-            <ImagePlaceholder ratio="1" height="72px" label="Coordinator" icon={22} radius="50%" />
+            <ImagePlaceholder ratio="1" height="72px" label="Coordinator" icon={22} radius="50%" style={{ width: 72, flex: "none" }} />
             <div>
               <strong>{c.name}</strong>
               <span>{c.phone}</span>

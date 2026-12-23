@@ -74,7 +74,7 @@ export function PrizePoolSection() {
         <SectionHeading
           eyebrow="Win Big"
           title="Total Prize Pool"
-          description="Compete in PIONEER 2027 and win from a massive prize pool across all events. The bigger the challenge, the bigger the reward!"
+          description="Compete in Pioneer 2K27 and win from a massive prize pool across all events. The bigger the challenge, the bigger the reward!"
         />
         
         <motion.div

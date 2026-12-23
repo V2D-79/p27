@@ -17,7 +17,7 @@ export function LogoPlaceholder({ size = 40, light = false, withText = true }: L
       </span>
       {withText && (
         <span className="logo-ph-text">
-          <strong>[Festival Name]</strong>
+          <strong>Pioneer 2K27</strong>
           <em>[2026]</em>
         </span>
       )}

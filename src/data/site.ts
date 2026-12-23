@@ -13,7 +13,7 @@ export type Site = PendulumOptions & {
 };
 
 export const SITE: Site = {
-  title: "Pioneer 2027 — National Tech Festival",
+  title: "Pioneer 2K27 — National Tech Festival",
   description: "The annual national technology festival. Placeholder skeleton website.",
 
   brand: "pioneer",
@@ -27,7 +27,7 @@ export const SITE: Site = {
     { text: "Ready to explore?", link: "/about" },
     { text: "Ready to meet us?", link: "/contact" },
   ],
-  answer: "Pioneer 2027.",
+  answer: "Pioneer 2K27.",
   answerLink: "/about",
 
   tagline: "Design · Development · Growth",

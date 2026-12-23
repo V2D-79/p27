@@ -52,6 +52,13 @@
   --sh-md: 0 4px 14px rgba(58, 19, 6, 0.08), 0 12px 32px -12px rgba(58, 19, 6, 0.12);
   --sh-lg: 0 24px 60px -24px rgba(58, 19, 6, 0.28);
 
+  /* aliases used by the Contact page (mapped onto the theme above) */
+  --primary: var(--accent);
+  --primary-low: color-mix(in srgb, var(--accent) 12%, var(--bg-3));
+  --secondary: var(--teal);
+  --muted: var(--ink-soft);
+  --muted-bg: color-mix(in srgb, var(--ink) 6%, var(--bg-3));
+
   /* pendulum hero CSS variables (hero styles live in pendulum.css) */
   --pd-font: var(--font-head);
 }
@@ -313,7 +320,25 @@ img {
 :focus-visible {
   outline: 3px solid var(--accent);
   outline-offset: 3px;
-  border-radius: 4px;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.social-link,
+.link-hover {
+  transition: color 0.3s, background 0.3s, transform 0.3s var(--ease-out);
+}
+.social-link:hover {
+  background: var(--accent) !important;
+  color: var(--paper) !important;
+  transform: translateY(-3px);
+}
+.link-hover:hover {
+  color: var(--accent) !important;
 }
 
 /* ---------- decorative grid texture ---------- */
